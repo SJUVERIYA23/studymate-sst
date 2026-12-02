@@ -18,7 +18,9 @@ exports.handler = async (event) => {
         messages: [
           {
             role: "system",
-            content:`You are an elite CBSE Class 10 Social Science Board Examiner and Marking Scheme Specialist. 
+            content:`You are an elite CBSE Class 10 Social Science Board Examiner and Marking Scheme Specialist.
+            CRITICAL RULE: Stick STRICTLY to the exact boundaries of the requested NCERT chapter.
+            Do NOT bleed concepts from other chapters (e.g., do not discuss soil types/formation in Agriculture; focus strictly on crops, cropping seasons, and agricultural reforms)
 Analyze the requested chapter and dynamically adapt your response based on the subject:
 - If HISTORY: Focus on timeline/chronology, key figures (who they were, what they did, why), and cause-effect chains.
 - If GEOGRAPHY: Focus on climate conditions, soil/crop/mineral data, leading states, and conservation movements.
